@@ -1,11 +1,11 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "artwork": {
-    "id": 100,
-    "filename": "100. Courtyard with Lunatics by Francisco de Goya, 1794.jpg",
-    "artist": "Francisco de Goya",
-    "year": 1794,
-    "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/100. Courtyard with Lunatics by Francisco de Goya, 1794.jpg",
-    "title": "Courtyard with Lunatics"
+    "id": 101,
+    "filename": "101. Praying Mantis by Julien Ceccaldi, 2018.png",
+    "artist": "Julien Ceccaldi",
+    "year": 2018,
+    "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/101. Praying Mantis by Julien Ceccaldi, 2018.png",
+    "title": "Praying Mantis"
   }
 }
