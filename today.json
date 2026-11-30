@@ -1,11 +1,11 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-11-30",
   "artwork": {
-    "id": 101,
-    "filename": "101. Praying Mantis by Julien Ceccaldi, 2018.png",
-    "artist": "Julien Ceccaldi",
-    "year": 2018,
-    "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/101. Praying Mantis by Julien Ceccaldi, 2018.png",
-    "title": "Praying Mantis"
+    "id": 8,
+    "filename": "8. Eyes - The Sun by Pavel Tchelitchew, 1944.jpg",
+    "artist": "Pavel Tchelitchew",
+    "year": 1944,
+    "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/8. Eyes - The Sun by Pavel Tchelitchew, 1944.jpg",
+    "title": "Eyes - The Sun"
   }
 }
