@@ -35,6 +35,23 @@ def parse_filename(filename):
         year = int(match.group(3))
         return number, title, artist, year
     
+    # Lenient fallback for irregular dates ("c. 1835", "maybe 1973",
+    # "17th century", or no date at all). The year is kept as the text
+    # from the filename; the artist is everything between the last " by "
+    # and the first comma (or a trailing 4-digit year, or the end).
+    match = re.match(r'(\d+)\.\s*(.+)\s+by\s+(.+)$', name)
+    if match:
+        number = int(match.group(1))
+        title = match.group(2).strip()
+        rest = match.group(3).strip()
+        m = re.match(r'(.+?),\s*(.+)$', rest) or \
+            re.match(r'(.+?)\s+(\d{4})$', rest)
+        artist, year = (m.group(1).strip(), m.group(2).strip()) if m \
+            else (rest, None)
+        if year and re.fullmatch(r'\d{4}', year):
+            year = int(year)
+        return number, title, artist, year
+
     print(f"Warning: Could not parse filename: {filename}")
     return None, None, None, None
 

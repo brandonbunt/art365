@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "total_images": 189,
+  "total_images": 202,
   "images": [
     {
       "id": 1,
@@ -33,6 +33,14 @@
       "year": 1960,
       "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/4. Portrait of Dorothea by Max Ernst, 1960.jpg",
       "title": "Portrait of Dorothea"
+    },
+    {
+      "id": 5,
+      "filename": "5. Holy Mountain IV by Horace Pippin.jpg",
+      "artist": "Horace Pippin",
+      "year": null,
+      "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/5. Holy Mountain IV by Horace Pippin.jpg",
+      "title": "Holy Mountain IV"
     },
     {
       "id": 6,
@@ -113,6 +121,14 @@
       "year": 2008,
       "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/15. Kosmic Music by Wadada Leo Smith, 2008.jpg",
       "title": "Kosmic Music"
+    },
+    {
+      "id": 16,
+      "filename": "16. Title Unknown by Heriberto Cogollo, 19something.jpg",
+      "artist": "Heriberto Cogollo",
+      "year": "19something",
+      "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/16. Title Unknown by Heriberto Cogollo, 19something.jpg",
+      "title": "Title Unknown"
     },
     {
       "id": 17,
@@ -257,6 +273,14 @@
       "year": 1933,
       "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/34. Depósito de óleo by Candido Portinari, 1933.jpg",
       "title": "Depósito de óleo"
+    },
+    {
+      "id": 35,
+      "filename": "35. Desert Prospector by Frederic Remington, presumably 18something.png",
+      "artist": "Frederic Remington",
+      "year": "presumably 18something",
+      "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/35. Desert Prospector by Frederic Remington, presumably 18something.png",
+      "title": "Desert Prospector"
     },
     {
       "id": 36,
@@ -433,6 +457,14 @@
       "year": 2022,
       "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/57. Appearance of Crosses 2022-16 by Ding Yi, 2022.jpg",
       "title": "Appearance of Crosses 2022-16"
+    },
+    {
+      "id": 58,
+      "filename": "58. Never Look Back by Michael Bell, c. 2008-2009.jpg",
+      "artist": "Michael Bell",
+      "year": "c. 2008-2009",
+      "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/58. Never Look Back by Michael Bell, c. 2008-2009.jpg",
+      "title": "Never Look Back"
     },
     {
       "id": 59,
@@ -651,6 +683,14 @@
       "title": "Full Moon Over Kilauea"
     },
     {
+      "id": 86,
+      "filename": "86. Rabbit Painting by Tokugawa Iemitsu, 17th century.jpg",
+      "artist": "Tokugawa Iemitsu",
+      "year": "17th century",
+      "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/86. Rabbit Painting by Tokugawa Iemitsu, 17th century.jpg",
+      "title": "Rabbit Painting"
+    },
+    {
       "id": 87,
       "filename": "87. Landscape with Nuclear Power Plants by Carel Willink, 1982.jpg",
       "artist": "Carel Willink",
@@ -747,6 +787,14 @@
       "title": "Le monde du mâle II"
     },
     {
+      "id": 99,
+      "filename": "99. The Last Judgement by John Tokhabi, mid 12th century.jpg",
+      "artist": "John Tokhabi",
+      "year": "mid 12th century",
+      "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/99. The Last Judgement by John Tokhabi, mid 12th century.jpg",
+      "title": "The Last Judgement"
+    },
+    {
       "id": 100,
       "filename": "100. Courtyard with Lunatics by Francisco de Goya, 1794.jpg",
       "artist": "Francisco de Goya",
@@ -841,6 +889,14 @@
       "year": 2025,
       "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/111. Three Feet by Ethan Means, 2025.png",
       "title": "Three Feet"
+    },
+    {
+      "id": 112,
+      "filename": "112. March at Wild Goose Lodge by Nano Reid, maybe 1973.jpg",
+      "artist": "Nano Reid",
+      "year": "maybe 1973",
+      "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/112. March at Wild Goose Lodge by Nano Reid, maybe 1973.jpg",
+      "title": "March at Wild Goose Lodge"
     },
     {
       "id": 113,
@@ -1001,6 +1057,14 @@
       "year": 1969,
       "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/132. Pansies in Washington by Alma Thomas, 1969.jpg",
       "title": "Pansies in Washington"
+    },
+    {
+      "id": 133,
+      "filename": "133. Man Making a Net, Tomb of Ipuy by artist unknown, ca. 1295-1213 B.C..jpg",
+      "artist": "artist unknown",
+      "year": "ca. 1295-1213 B.C.",
+      "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/133. Man Making a Net, Tomb of Ipuy by artist unknown, ca. 1295-1213 B.C..jpg",
+      "title": "Man Making a Net, Tomb of Ipuy"
     },
     {
       "id": 134,
@@ -1201,6 +1265,14 @@
       "year": 1979,
       "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/158. Portrait of a man sitting by Dimitris Mytaras, 1979-80.jpg",
       "title": "Portrait of a man sitting"
+    },
+    {
+      "id": 159,
+      "filename": "159. Wanted, $2,000 Reward by Marcel Duchamp 1923.jpg",
+      "artist": "Marcel Duchamp",
+      "year": 1923,
+      "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/159. Wanted, $2,000 Reward by Marcel Duchamp 1923.jpg",
+      "title": "Wanted, $2,000 Reward"
     },
     {
       "id": 160,
@@ -1451,6 +1523,22 @@
       "title": "Car and ocean"
     },
     {
+      "id": 196,
+      "filename": "196. Chivo by Francisco Toledo, XXth century.jpg",
+      "artist": "Francisco Toledo",
+      "year": "XXth century",
+      "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/196. Chivo by Francisco Toledo, XXth century.jpg",
+      "title": "Chivo"
+    },
+    {
+      "id": 198,
+      "filename": "198. Deforestation of the Atlantic Forest by Johann Moritz Rugendas, c. 1835.jpg",
+      "artist": "Johann Moritz Rugendas",
+      "year": "c. 1835",
+      "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/198. Deforestation of the Atlantic Forest by Johann Moritz Rugendas, c. 1835.jpg",
+      "title": "Deforestation of the Atlantic Forest"
+    },
+    {
       "id": 199,
       "filename": "199. Spiral Axis by Christo Coetzee, 1949.jpg",
       "artist": "Christo Coetzee",
@@ -1459,12 +1547,28 @@
       "title": "Spiral Axis"
     },
     {
+      "id": 202,
+      "filename": "202. Offerings, Tomb of Nebamun by artist unknown, c. 1479 - 1458 BC.jpg",
+      "artist": "artist unknown",
+      "year": "c. 1479 - 1458 BC",
+      "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/202. Offerings, Tomb of Nebamun by artist unknown, c. 1479 - 1458 BC.jpg",
+      "title": "Offerings, Tomb of Nebamun"
+    },
+    {
       "id": 203,
       "filename": "203. Il quadrato di Villafranca by Giovanni Fattori, 1876-1880.jpg",
       "artist": "Giovanni Fattori",
       "year": 1876,
       "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/203. Il quadrato di Villafranca by Giovanni Fattori, 1876-1880.jpg",
       "title": "Il quadrato di Villafranca"
+    },
+    {
+      "id": 204,
+      "filename": "204. Pieta by a painter in the circle of Konrad Witz, c. 1440.jpg",
+      "artist": "a painter in the circle of Konrad Witz",
+      "year": "c. 1440",
+      "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/204. Pieta by a painter in the circle of Konrad Witz, c. 1440.jpg",
+      "title": "Pieta"
     },
     {
       "id": 205,
