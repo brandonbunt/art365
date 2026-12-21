@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "artwork": {
-    "id": 5,
-    "filename": "5. Holy Mountain IV by Horace Pippin.jpg",
-    "artist": "Horace Pippin",
-    "year": null,
-    "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/5. Holy Mountain IV by Horace Pippin.jpg",
-    "title": "Holy Mountain IV"
+    "id": 10,
+    "filename": "10. The Past by Mikalojus Konstantinas Ciurlionis, 1907.jpg",
+    "artist": "Mikalojus Konstantinas Ciurlionis",
+    "year": 1907,
+    "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/10. The Past by Mikalojus Konstantinas Ciurlionis, 1907.jpg",
+    "title": "The Past"
   }
 }
