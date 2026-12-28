@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "artwork": {
-    "id": 169,
-    "filename": "169. MacNamara by Robert Henri, 1925.jpg",
-    "artist": "Robert Henri",
-    "year": 1925,
-    "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/169. MacNamara by Robert Henri, 1925.jpg",
-    "title": "MacNamara"
+    "id": 204,
+    "filename": "204. Pieta by a painter in the circle of Konrad Witz, c. 1440.jpg",
+    "artist": "a painter in the circle of Konrad Witz",
+    "year": "c. 1440",
+    "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/204. Pieta by a painter in the circle of Konrad Witz, c. 1440.jpg",
+    "title": "Pieta"
   }
 }
