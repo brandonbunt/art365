@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "artwork": {
-    "id": 204,
-    "filename": "204. Pieta by a painter in the circle of Konrad Witz, c. 1440.jpg",
-    "artist": "a painter in the circle of Konrad Witz",
-    "year": "c. 1440",
-    "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/204. Pieta by a painter in the circle of Konrad Witz, c. 1440.jpg",
-    "title": "Pieta"
+    "id": 3,
+    "filename": "3. Pharmacie by Marcel Duchamp, 1914.jpg",
+    "artist": "Marcel Duchamp",
+    "year": 1914,
+    "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/3. Pharmacie by Marcel Duchamp, 1914.jpg",
+    "title": "Pharmacie"
   }
 }
