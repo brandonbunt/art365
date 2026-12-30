@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "artwork": {
-    "id": 3,
-    "filename": "3. Pharmacie by Marcel Duchamp, 1914.jpg",
-    "artist": "Marcel Duchamp",
-    "year": 1914,
-    "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/3. Pharmacie by Marcel Duchamp, 1914.jpg",
-    "title": "Pharmacie"
+    "id": 206,
+    "filename": "206. Trompe l_Oeil by Jean Etienne Liotard, 1771.jpg",
+    "artist": "Jean Etienne Liotard",
+    "year": 1771,
+    "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/206. Trompe l_Oeil by Jean Etienne Liotard, 1771.jpg",
+    "title": "Trompe l_Oeil"
   }
 }
