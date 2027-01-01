@@ -1,11 +1,11 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "artwork": {
-    "id": 120,
-    "filename": "120. The Infant Moses by Gustave Moureau, 1876-79.jpg",
-    "artist": "Gustave Moureau",
-    "year": 1876,
-    "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/120. The Infant Moses by Gustave Moureau, 1876-79.jpg",
-    "title": "The Infant Moses"
+    "id": 31,
+    "filename": "31. White Pekinese by Sanyu, 1931.jpg",
+    "artist": "Sanyu",
+    "year": 1931,
+    "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/31. White Pekinese by Sanyu, 1931.jpg",
+    "title": "White Pekinese"
   }
 }
