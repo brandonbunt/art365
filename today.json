@@ -1,11 +1,11 @@
 {
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "artwork": {
-    "id": 31,
-    "filename": "31. White Pekinese by Sanyu, 1931.jpg",
-    "artist": "Sanyu",
-    "year": 1931,
-    "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/31. White Pekinese by Sanyu, 1931.jpg",
-    "title": "White Pekinese"
+    "id": 66,
+    "filename": "66. Apocalypse by Merab Abramishvili, 1994.jpg",
+    "artist": "Merab Abramishvili",
+    "year": 1994,
+    "url": "https://raw.githubusercontent.com/brandonbunt/art365/main/images/66. Apocalypse by Merab Abramishvili, 1994.jpg",
+    "title": "Apocalypse"
   }
 }
